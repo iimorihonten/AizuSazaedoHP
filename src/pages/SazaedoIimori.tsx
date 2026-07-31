@@ -34,7 +34,7 @@ const SazaedoIimori = () => {
       },
       {
         title: "大正年間と昭和初期",
-        content: "大正四年（1915）には屋根葺替（ふきかえ）工事がなされた。\n大正七年祖父正信没後、その長男正利が跡を継いだが、昭和四年地元一箕村長在職中に死去した。\nその跡は三男である私の父正成が継ぐことになった。\n正成は、陸軍中佐退役後大阪市役所十年間の奉職を経て、昭和六年（1931）に帰郷してその事業に当たった。\nこの際本家は、従来病人続出（結核等）の弊を防ぐため、正宗寺以来の曲屋（まがりや）を取り除き現状のように改築した。\n\n昭和七年には、さざえ堂従来のこけら葺き屋根の上に銅板を重ねて葺き、耐久を図り面目を一新した。"
+        content: "大正四年（1915）には屋根葺替（ふきかえ）工事がなされた。\n\n大正七年祖父正信没後、その長男正利が跡を継いだが、昭和四年地元一箕村長在職中に死去した。\nその跡は三男である私の父正成が継ぐことになった。正成は、陸軍中佐退役後大阪市役所十年間の奉職を経て、昭和六年（1931）に帰郷してその事業に当たった。\nこの際本家は、従来病人続出（結核等）の弊を防ぐため、正宗寺以来の曲屋（まがりや）を取り除き現状のように改築した。\n\n昭和七年には、さざえ堂従来のこけら葺き屋根の上に銅板を重ねて葺き、耐久を図り面目を一新した。"
       },
       {
         title: "大東亜戦争後",
@@ -92,7 +92,7 @@ const SazaedoIimori = () => {
       },
       {
         title: "Taisho Era and Early Showa",
-        content: "In 1915 (Taisho 4), the roof was rethatched (re-roofed).\nAfter my grandfather Masanobu died in Taisho 7, his eldest son Masatoshi succeeded him, but died in Showa 4 while serving as head of the local Ikki village.\nSuccession then passed to the third son, my father Masanari.\nAfter retiring as a lieutenant colonel in the army and serving ten years in the Osaka city government, Masanari returned home in 1931 (Showa 6) to take charge of the family work.\nAt that time the main house removed the L-shaped *magariya* wing that had stood since the Shosoji era—done to reduce the recurring illness (including tuberculosis) associated with the old arrangement—and rebuilt it into the form it has today.\n\nIn Showa 7, copper sheets were laid over Sazaedo’s traditional wood-shingle (*kokera*) roof to improve durability and renew its appearance."
+        content: "In 1915 (Taisho 4), the roof was rethatched (re-roofed).\n\nAfter my grandfather Masanobu died in Taisho 7, his eldest son Masatoshi succeeded him, but died in Showa 4 while serving as head of the local Ikki village.\nSuccession then passed to the third son, my father Masanari. After retiring as a lieutenant colonel in the army and serving ten years in the Osaka city government, Masanari returned home in 1931 (Showa 6) to take charge of the family work.\nAt that time the main house removed the L-shaped magariya wing that had stood since the Shosoji era—done to reduce the recurring illness (including tuberculosis) associated with the old arrangement—and rebuilt it into the form it has today.\n\nIn Showa 7, copper sheets were laid over Sazaedo’s traditional wood-shingle (kokera) roof to improve durability and renew its appearance."
       },
       {
         title: "After the Greater East Asia War (Post–World War II)",
